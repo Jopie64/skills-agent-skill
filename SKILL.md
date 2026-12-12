@@ -15,6 +15,8 @@ Every skill is a git repository checked out as a folder in the agent skills dire
 
 Install by cloning the skill repository into the skills directory, in a folder named after the skill. Update by moving to the default branch and pulling.
 
+Skills whose scripts need dependencies pin them inside the skill with a lockfile and ignore the installed tree in git; the install and update commands belong in `README.md`, never in `SKILL.md`.
+
 ## Making changes
 
 Move to the default branch and sync first, then make the change on a branch and open a pull request with the `gh` CLI. Pass the description from a file (`--body-file`), not inline: backticks inside a double-quoted string are interpreted by the shell (escape characters in PowerShell, command substitution in bash). Send the user the pull request link and let them review it. When merging, pass a custom merge commit text instead of GitHub's default "Merge pull request" one, with a `Pull-Request: #<id>` footer.
