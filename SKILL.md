@@ -28,6 +28,7 @@ Move to the default branch and sync first, then make the change on a branch and 
 
 - User-specific config, paths, or directory structures
 - Things a model already knows
+- Content the tool's own reference already covers: if the skill tells the agent to read `--help`, a spec command or a schema first, do not repeat it
 - Content based on what the model assumes to be true — base it on actual observed context
 - Concrete real-world examples (specific GUIDs, emails, URLs, IDs) — state the rule itself, not a sample value
 - A note that a problem used to exist or is now solved ("X no longer happens"), unless it changes what to do — skills are read cold, so keep the remedy and drop the status update.
