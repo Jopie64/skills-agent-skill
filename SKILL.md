@@ -9,6 +9,8 @@ Every skill is a git repository checked out as a folder in the agent skills dire
 
 **Read `SKILL.md` first, not `README.md`.** Make agent-facing changes in `SKILL.md`; `README.md` is human-facing setup docs.
 
+Deeper material can live in `references/` files, each indexed from `SKILL.md` with its load condition; don't repeat that load trigger inside the reference file itself.
+
 **In some harnesses, like Copilot, the skill tool's "Related files" list can omit `SKILL.md` even though the injected content is SKILL.md's.** Don't infer which file was loaded from that list — if in doubt, read both files with your file-viewing tool and compare against what was actually injected.
 
 ## Installing and updating
